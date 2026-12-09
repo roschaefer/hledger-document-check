@@ -6,7 +6,7 @@ on:
 
 jobs:
   ci:
-    uses: roschaefer/reusable-workflows/.github/workflows/rust-ci.yml@06ebd041daeb876b4fa95944451f4d90aeab4fb5 # main
+    uses: roschaefer/reusable-workflows/.github/workflows/rust-ci.yml@e5dbdf2a2a3baa9d9e6a8f56285c5ff6c02cc62d # main
     permissions:
       contents: write
     with:
